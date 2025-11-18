@@ -1,24 +1,34 @@
-'''
+"""
 SPDX helper data and functions for license parsing
-'''
-from src.config_parsers_nlp.thresholds import LICENSE_WHITELIST, LICENSE_BLACKLIST, LICENSE_AMBIGUOUS_03, LICENSE_AMBIGUOUS_07, LICENSE_ALIASES
+"""
+
+from typing import Tuple
+from src.config_parsers_nlp.thresholds import (
+    LICENSE_WHITELIST,
+    LICENSE_BLACKLIST,
+    LICENSE_AMBIGUOUS_03,
+    LICENSE_AMBIGUOUS_07,
+    LICENSE_ALIASES,
+)
+
 
 def normalize_license(text: str) -> str:
-    '''
+    """
     Normalize license text for SPDX matching
-    '''
+    """
     norm = text.strip().lower()
     for alias, spdx in LICENSE_ALIASES.items():
-       if alias in norm:
-           return spdx
+        if alias in norm:
+            return spdx
     return norm
 
-def classify_license(text: str) -> (float, str):
-    '''
+
+def classify_license(text: str) -> Tuple[float, str]:
+    """
     Classify license text into whitelist/blacklist/ambiguous categories
     Returns (score, category)
-    '''
-    norm = text # normalize_license(text) if needed later
+    """
+    norm = normalize_license(text)
     if norm in LICENSE_WHITELIST:
         return (1.0, f"Explicit SPDX whitelist: {norm}")
     if norm in LICENSE_BLACKLIST:

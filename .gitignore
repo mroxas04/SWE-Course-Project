@@ -1,4 +1,171 @@
-# Python bytecode
+# Python
+# Local Python virtualenvs
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Python caches
 __pycache__/
 *.py[cod]
 *$py.class
+*.so
+.Python
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Type checking
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+
+# Testing
+.pytest_cache/
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+htmlcov/
+.hypothesis/
+.tox/
+.nox/
+test_results.txt
+*.test-results
+test-results/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# pipenv
+Pipfile.lock
+
+# Poetry
+poetry.lock
+
+# Celery
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath parsed files
+*.sage.py
+
+# Environments
+.env
+.env.local
+.env.*.local
+*.env
+
+# IDEs and editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+registry.db
+test_id_gen.db
+
+# Logs
+*.log
+logs/
+*.log.*
+
+# Node.js / Frontend
+frontend/node_modules/
+frontend/build/
+frontend/.env
+frontend/.env.local
+frontend/.env.*.local
+frontend/dist/
+frontend/.cache/
+frontend/.parcel-cache/
+frontend/.next/
+frontend/out/
+frontend/.nuxt/
+frontend/.vuepress/dist/
+frontend/.serverless/
+frontend/.fusebox/
+frontend/.dynamodb/
+frontend/.tern-port/
+frontend/.yarn/
+frontend/.pnp.*
+frontend/.yarn-integrity
+frontend/.yarn/cache
+frontend/.yarn/unplugged
+frontend/.yarn/build-state.yml
+frontend/.yarn/install-state.gz
+frontend/.pnp.js
+
+# AWS / Lambda deployment artifacts
+lambda_package/
+lambda_deployment.zip
+.serverless/
+.aws-sam/
+samconfig.toml
+
+# Test files and uploads (temporary)
+uploads/
+test-model/
+test-model.zip
+downloaded-model.zip
+search.json
+
+# ZIP files (but keep requirements files)
+*.zip
+!requirements*.txt
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+
+# Selenium / Browser automation
+*.crx
+geckodriver
+chromedriver
+*.exe
+
+# Code quality tool caches
+.ruff_cache/
+.bandit
+.safety/
+
+# Local configuration files (keep example files)
+config.local.*
+settings.local.*
+
+# OpenAPI specification (not needed in repo)
+ece461_fall_2025_openapi_spec.yaml
+
+# Local verification docs (not needed in repo)
+REQUIREMENTS_VERIFICATION.md
